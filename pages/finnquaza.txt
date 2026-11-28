@@ -1,0 +1,2 @@
+[person[Finnquaza|images/users/finnquaza.png|Username:finnquaza|Mod role:Kitten Manager|[[xp-roles|XP role]]:Ruby Chocolate Dragon]person]
+<p><strong>Finnquaza</strong> is a moderator of [[dashnet-forums-discord-server|DashNet Forums]]. He is also known simply as Finn or The Quaza. He is known for having more [[server-xp|server XP]] than any other user.</p>
