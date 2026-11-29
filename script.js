@@ -170,9 +170,9 @@ function themeChange() {
 function setTheme(theme) {
   themeSelect.selectedIndex = theme
   let themes = [
-    {"accent-color": "#142c94","bg-color": "#d0d4d8","bg-color2": "#302d3a","text-color": "#000000"},
-    {"accent-color": "#901494","bg-color": "#d8d0d7","bg-color2": "#382d3a","text-color": "#000000"},
-    {"accent-color": "#943814","bg-color": "#d8d3d0","bg-color2": "#4d3a2b","text-color": "#000000"},
+    {"accent-color": "#142c94","bg-color": "#d0d4d8","bg-color2": "#302d3a","text-color": "#000000","header-img-small": "url(\"/images/small-header-blue.png\")","header-img": "url(\"/images/header-blue.png\")"},
+    {"accent-color": "#901494","bg-color": "#d8d0d7","bg-color2": "#382d3a","text-color": "#000000","header-img-small": "url(\"/images/small-header-magenta.png\")","header-img": "url(\"/images/header-magenta.png\")"},
+    {"accent-color": "#943814","bg-color": "#d8d3d0","bg-color2": "#4d3a2b","text-color": "#000000","header-img-small": "url(\"/images/small-header-orange.png\")","header-img": "url(\"/images/header-orange.png\")"},
   ]
   for (key in themes[theme]) {cssChange(key,themes[theme][key])}
 };

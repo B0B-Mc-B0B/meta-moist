@@ -107,4 +107,13 @@ const pages = {
   "crowfan67":{title:"crowfan67", redirect:"crowington"},
   "crowington-is-blocked":{title:"Crowington is BLOCKED", redirect:"crowington"},
   "dear-diary-today-crowington-is-blocked":{title:"dear diary today crowington is BLOCKED", redirect:"crowington"},
+  "xp-farming":{title:"XP farming"},
+  "xp-farm":{title:"XP farm", redirect:"xp-farming"},
+  "xp-farmer":{title:"XP farmer", redirect:"xp-farming"},
+  "aski":{title:"Aski"},
+  "askalotle":{title:"Askalotle", redirect:"aski"},
+  "500-cigarettes":{title:"500 cigarettes"},
+  "five-hundred-cigarettes":{title:"Five hundred cigarettes", redirect:"500-cigarettes"},
+  "40-bees":{title:"40 bees"},
+  "forty-bees":{title:"Forty bees", redirect:"40-bees"},
 };

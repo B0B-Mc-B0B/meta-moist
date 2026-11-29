@@ -1,0 +1,2 @@
+[person[Aski|images/users/aski.png|Username:askalotle|Mod role:Kitten Manager|[[xp-roles|XP role]]:Ruby Chocolate Dragon]person]
+<p><strong>Aski</strong> is a moderator of [[dashnet-forums-discord-server|DashNet Forums]].</p>
