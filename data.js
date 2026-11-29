@@ -116,4 +116,12 @@ const pages = {
   "five-hundred-cigarettes":{title:"Five hundred cigarettes", redirect:"500-cigarettes"},
   "40-bees":{title:"40 bees"},
   "forty-bees":{title:"Forty bees", redirect:"40-bees"},
+  "lightshorts":{title:"LightShorts"},
+  "lorts":{title:"Lorts", redirect:"lightshorts"},
+  "averrra":{title:"Averrra", redirect:"lightshorts"},
+  "averra":{title:"Averra", redirect:"lightshorts"},
+  "good-averra":{title:"Good Averra", redirect:"lightshorts"},
+  "cookie-cafe":{title:"Cookie Cafe"},
+  "cafe":{title:"Cafe", redirect:"cookie-cafe"},
+  "cookie-Cafe-for-casual-conversation":{title:"Cookie Cafe - For Casual Conversation", redirect:"cookie-cafe"},
 };
