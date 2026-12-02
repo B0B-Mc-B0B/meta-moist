@@ -124,4 +124,13 @@ const pages = {
   "cookie-cafe":{title:"Cookie Cafe"},
   "cafe":{title:"Cafe", redirect:"cookie-cafe"},
   "cookie-Cafe-for-casual-conversation":{title:"Cookie Cafe - For Casual Conversation", redirect:"cookie-cafe"},
+  "withered-bonnie-speech-bubble":{title:"Withered Bonnie speech bubble"},
+  "withered-bonnie":{title:"Withered Bonnie", redirect:"withered-bonnie-speech-bubble"},
+  "arkkos":{title:"Arkkos"},
+  "arkrose":{title:"Arkrose", redirect:"arkkos"},
+  "arccos":{title:"Arccos", redirect:"arkkos"},
+  "nikki":{title:"Nikki"},
+  "nikkiennelyn":{title:"NikkiEnnelyn", redirect:"nikki"},
+  "nel-happiness-emojis":{title:"NEL happiness emojis"},
+  "emoji-gacha":{title:"Emoji Gacha"},
 };

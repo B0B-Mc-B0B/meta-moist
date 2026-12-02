@@ -1,0 +1,11 @@
+<p>The <strong>NEL happiness emojis</strong> are a set of six emojis in [[dashnet-forums-discord-server|DashNet Forums]] that are from sprites in [[neverending-legacy|NeverEnding Legacy]]. As they are from NeverEnding Legacy (often shortened to NEL) they all have the "nel" prefix. In NEL, the five sprites of coloured faces represent different level of happiness, a numerical attribute of one's civilization in NEL. The skull sprite is unique as is used for the happiness attribute when the civilization has gone extinct. The emojis were suggested by [[Fractyl]], who also provided cropped and high resolution versions of the sprites appropriate for use as emojis. The original names were based on the file names of the images Fractyl provided. Per a suggestion by Leo, they were later renamed using names from unused NEL code, with the exception of nelSkull.</p>
+<p>Below is a list of the emojis. Their current emoji names are listed primarily, with the original names given by Fractyl in parentheses.
+<ul>
+  <li>[[nelEuphoric]] (nelHappy)</li>
+  <li>nelPleasant (nelSatisfied)</li>
+  <li>nelAverage (nelUnhappy)</li>
+  <li>nelMediocre (nelMad)</li>
+  <li>nelMiserable (nelEnraged)</li>
+  <li>nelSkull</li>
+</ul>
+</p>
