@@ -15,4 +15,5 @@
     <li>White Chocolate Dragon</li>
     <li>Ruby Chocolate Dragon</li>
   </ul>
+  The Awakened role given to verified users is sometimes treated as the "XP role" of users that have not gained enough XP to get Freshly Baked.
 </p>

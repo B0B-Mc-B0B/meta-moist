@@ -133,4 +133,13 @@ const pages = {
   "nikkiennelyn":{title:"NikkiEnnelyn", redirect:"nikki"},
   "nel-happiness-emojis":{title:"NEL happiness emojis"},
   "emoji-gacha":{title:"Emoji Gacha"},
+  "bread-tastes-better-than-key":{title:"Bread tastes better than key"},
+  "bread7053":{title:"Bread7053"},
+  "bread7o53":{title:"Bread7o53", redirect:"bread7053"},
+  "bread70533-78125":{title:"bread70533_78125", redirect:"bread7053"},
+  "key7053":{title:"Key7053"},
+  "limes":{title:"Limes"},
+  "limes5402":{title:"limes5402", redirect:"limes"},
+  "ruby-chocolate-dragon":{title:"Ruby Chocolate Dragon"},
+  "rchd":{title:"RChD", redirect:"ruby-chocolate-dragon"},
 };
