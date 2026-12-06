@@ -1,2 +1,4 @@
 <span class="disambiguation_notice">This article is about the Discord server. For the defunct forums, see [[dashnet-forums|DashNet Forums]].</span>
-<p><strong>DashNet Forums</strong> is a Discord server dedicated to the discussion of [[DashNet]]. The server is owned by [[orteil|Orteil]].</p>
+<p>Owned by [[orteil|Orteil]], <strong>DashNet Forums</strong> is a Discord server dedicated to the discussion of [[DashNet]]</p>
+<h2>Categories</h2>
+<p>The Discord server's channels are separated into distinct categories for easier navigation within the server. Each one </p>
